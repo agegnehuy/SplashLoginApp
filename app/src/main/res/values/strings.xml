@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">login</string>
+    <string name="get_inside">get inside!</string>
+    <string name="login_title">Login</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+</resources>
